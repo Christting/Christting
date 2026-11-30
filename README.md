@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Christ Ting — Software Engineering at Universiti Teknologi Malaysia" width="100%" />
+  <img src="./assets/christ-cat-run.gif" alt="A little cat running across Christ's profile banner" width="100%" />
 </div>
 
-<br />
-
 <div align="center">
+  <strong>Software Engineering undergraduate · Universiti Teknologi Malaysia</strong><br />
+  <em>Software development · UI/UX design · practical AI</em><br /><br />
   <a href="https://christting-portfolio-2026.web.app">Portfolio</a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/christting/">LinkedIn</a>
@@ -12,55 +12,90 @@
   <a href="https://github.com/Christting">GitHub</a>
 </div>
 
-<br />
-
-> I enjoy the small moment when an idea becomes something useful.
-
-I’m a Software Engineering student at **Universiti Teknologi Malaysia**. I like making thoughtful digital products and exploring how web, mobile, AI, and connected devices can solve everyday problems.
-
 ---
 
-## Selected work
+## About me
 
-### 01 · HolyShip
+I’m a Software Engineering student at **UTM** with experience building web, mobile, AI, and IoT projects. I’m interested in user-centred product development, thoughtful UI/UX, and practical AI that helps solve everyday problems.
 
-An evidence-based workflow for checking shipping instructions against bills of lading, bringing automated verification and human review into one clear process.
+## Achievements
 
-*Champion · Averis × Monash Hackathon 2026*  
-[Explore the project →](https://github.com/Christting/HolyShip)
+| Recognition | Event / project |
+|:--|:--|
+| **Champion** | Averis × Monash Hackathon 2026 · HolyShip |
+| **Netizen’s Choice Award** | UTM × Hackathon 2026 · SeedDown |
+| **Top 10** | UTMHackathon 2026 |
+| **Top 10** | 2nd Smart Earth Hackathon |
 
-### 02 · SeedDown
+## Selected projects
 
-An AI and IoT vertical farming platform: ESP32 sensors, growing guidance, and an interactive 3D view of the farm, all in one connected experience.
+| Project | A look inside |
+|:--|:--|
+| [**HolyShip**](https://github.com/Christting/HolyShip) | Shipping-document verification that compares shipping instructions with bills of lading, flags discrepancies, and routes uncertain cases for review. |
+| [**LoadLight**](https://github.com/Christting/Loadlight) | A student workload and wellbeing platform for tracking tasks, exploring new commitments, and finding a more balanced schedule. |
+| [**SeedDown**](https://github.com/jiahui-1101/SeedDown) | An AI + IoT vertical-farming platform connecting ESP32 sensors, farm guidance, predictive alerts, and an interactive 3D dashboard. |
+| **Warung Wise** | A micro-hawker finance concept with receipt understanding, voice-based bookkeeping, profit insights, and loan simulation. |
+| **EventOra** | A campus event platform for discovery, registration, digital tickets, QR check-in, and organiser tools. |
+| **Tree Mapping Data System** | A botanical-garden platform bringing tree records, visitor education, ranger workflows, and map visualisations together. |
+| **EcoRabbit** | A sustainable-housing assistant centred on commute-aware recommendations and practical decision support. |
+| **PAYUNG** | An offline-first disaster-response concept connecting health profiles with clearer information and rescue workflows. |
 
-*Netizen’s Choice Award*  
-[Explore the project →](https://github.com/jiahui-1101/SeedDown)
+## Education
 
-### 03 · Portfolio
+**Universiti Teknologi Malaysia** · Bachelor of Software Engineering with Honours  
+2024–present · **CGPA 3.97 / 4.00** · Expected graduation: October 2028
 
-A small home on the web for my background, experiments, and selected work.
+**UTM Foundation** · 2023–2024 · **CGPA 3.90 / 4.00**
 
-[Visit the site →](https://christting-portfolio-2026.web.app)
+**SMK Sungai Merah** · Science stream · SPM: **10As** · 2018–2022
 
----
-
-## Things I like exploring
-
-Web and mobile experiences · AI that helps people make decisions · IoT and the physical world · Clear, considerate design
-
-## Tools in my notebook
+## Tech stack
 
 **Programming languages**  
-C++ · Java · Python · JavaScript · TypeScript · PHP · R · SQL
+![C++](https://img.shields.io/badge/C%2B%2B-697B68?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-697B68?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-697B68?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-697B68?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-697B68?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-697B68?style=flat-square&logo=php&logoColor=white)
+![R](https://img.shields.io/badge/R-697B68?style=flat-square&logo=r&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-697B68?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-697B68?style=flat-square&logo=css3&logoColor=white)
 
-**Frameworks and platforms**  
-React · Next.js · Vue · Flutter · Spring · Node.js · FastAPI · Firebase · ESP32
+**Frameworks & platforms**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-A27C5A?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-A27C5A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-A27C5A?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-A27C5A?style=flat-square&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-A27C5A?style=flat-square&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-A27C5A?style=flat-square&logo=fastapi&logoColor=white)
+![Slim](https://img.shields.io/badge/Slim-A27C5A?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-A27C5A?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-A27C5A?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-A27C5A?style=flat-square&logo=threedotjs&logoColor=white)
 
-**Other tools**  
-Git · GitHub · MySQL · PostgreSQL · Three.js · Visual Studio Code
+**Databases, tools & hardware**  
+![MySQL](https://img.shields.io/badge/MySQL-8A7480?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8A7480?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-8A7480?style=flat-square&logo=firebase&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-8A7480?style=flat-square&logo=espressif&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-8A7480?style=flat-square&logo=wireshark&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-8A7480?style=flat-square&logo=cisco&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-8A7480?style=flat-square&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-8A7480?style=flat-square&logo=jira&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-8A7480?style=flat-square&logo=visualstudiocode&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-8A7480?style=flat-square&logo=autodesk&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-8A7480?style=flat-square&logo=visualstudio&logoColor=white)
 
-<br />
+**Also used in projects:** Microsoft Graph API · localStorage
+
+## Beyond code
+
+**Head of Multimedia · FDC · 2026–2027**  
+Creating visual content and multimedia coverage for dance events and communications.
+
+**Languages:** English and Chinese (fluent) · Bahasa Melayu, Hokkien, and Korean (basic)
 
 <div align="center">
-  <sub>Still learning; always curious.</sub>
+  <sub>Thanks for stopping by. The little cat is on its way somewhere.</sub>
 </div>
