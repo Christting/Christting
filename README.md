@@ -34,71 +34,30 @@ I’m a Software Engineering student at **UTM** with experience building web, mo
 
 ## Competition projects
 
-### 🥇 HolyShip · Averis × Monash Hackathon 2026
-
-Shipping-document verification that compares shipping instructions with bills of lading, flags discrepancies, and routes uncertain cases for review.
-
-![Champion](https://img.shields.io/badge/CHAMPION-DB2777?style=flat-square) ![Team project](https://img.shields.io/badge/TEAM_PROJECT-2563EB?style=flat-square)  
-[My fork](https://github.com/Christting/HolyShip) · [Original project](https://github.com/mavisbong41/HolyShip)
-
-### 🌱 SeedDown · UTM × Hackathon 2026
-
-An AI + IoT vertical-farming platform connecting ESP32 sensors, farm guidance, predictive alerts, and an interactive 3D dashboard.
-
-![Netizen's Choice Award](https://img.shields.io/badge/NETIZENS_CHOICE-7C3AED?style=flat-square) ![Team project](https://img.shields.io/badge/TEAM_PROJECT-2563EB?style=flat-square)  
-[My fork](https://github.com/Christting/SeedDown) · [Original project](https://github.com/jiahui-1101/SeedDown)
-
-### 💡 Warung Wise · KitaHack 2026
-
-A micro-hawker finance concept with receipt understanding, voice-based bookkeeping, profit insights, loan simulation, and profit-and-loss reporting.
-
-![Competition project](https://img.shields.io/badge/KITAHACK_2026-F97316?style=flat-square)
-
-### 🏡 EcoRabbit · SDG XI Hackathon 2025
-
-A sustainable-housing assistant centred on commute-aware recommendations and practical decision support.
-
-![Competition project](https://img.shields.io/badge/SDG_XI_2025-F97316?style=flat-square)  
-[My fork](https://github.com/Christting/EcoRabbit) · [Original project](https://github.com/jiahui-1101/SDG-XI-Hackathon)
-
-### 🛟 PAYUNG · GodamLah 2.0 2025
-
-An offline-first disaster-response concept connecting health profiles with clearer information and rescue workflows.
-
-![Competition project](https://img.shields.io/badge/GODAMLAH_2.0_2025-F97316?style=flat-square)  
-[My fork](https://github.com/Christting/PAYUNG) · [Original project](https://github.com/jiahui-1101/GodamLah2.0)
+| Project | Event & recognition | What it is |
+|:--|:--|:--|
+| **HolyShip**<br />[My fork](https://github.com/Christting/HolyShip) · [Original](https://github.com/mavisbong41/HolyShip) | Averis × Monash Hackathon 2026<br />![Champion](https://img.shields.io/badge/CHAMPION-DB2777?style=flat-square) ![Team](https://img.shields.io/badge/TEAM-2563EB?style=flat-square) | Shipping-document verification that compares instructions with bills of lading, flags discrepancies, and routes uncertain cases for review. |
+| **SeedDown**<br />[My fork](https://github.com/Christting/SeedDown) · [Original](https://github.com/jiahui-1101/SeedDown) | UTM × Hackathon 2026<br />![Netizen's Choice](https://img.shields.io/badge/NETIZENS_CHOICE-7C3AED?style=flat-square) ![Team](https://img.shields.io/badge/TEAM-2563EB?style=flat-square) | AI + IoT vertical farming with ESP32 sensors, farm guidance, predictive alerts, and an interactive 3D dashboard. |
+| **Warung Wise** | KitaHack 2026<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Micro-hawker finance concept with receipt understanding, voice-based bookkeeping, profit insights, loan simulation, and reporting. |
+| **EcoRabbit**<br />[My fork](https://github.com/Christting/EcoRabbit) · [Original](https://github.com/jiahui-1101/SDG-XI-Hackathon) | SDG XI Hackathon 2025<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Sustainable-housing assistant centred on commute-aware recommendations and practical decision support. |
+| **PAYUNG**<br />[My fork](https://github.com/Christting/PAYUNG) · [Original](https://github.com/jiahui-1101/GodamLah2.0) | GodamLah 2.0 · 2025<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Offline-first disaster-response concept connecting health profiles with clearer information and rescue workflows. |
 
 ## Group projects
 
-### 📚 LoadLight
-
-A student workload and wellbeing platform for tracking tasks, exploring new commitments, and finding a more balanced schedule.
-
-![Team project](https://img.shields.io/badge/TEAM_PROJECT-7C3AED?style=flat-square)  
-[Repository](https://github.com/Christting/Loadlight)
-
-### 🎟️ EventOra
-
-A campus event platform for discovery, registration, digital tickets, QR check-in, and organiser tools.
-
-![Team project](https://img.shields.io/badge/TEAM_PROJECT-7C3AED?style=flat-square)  
-[Repository](https://github.com/Christting/EventOra)
-
-### 🌳 Tree Mapping Data System
-
-A botanical-garden platform bringing tree records, visitor education, ranger workflows, and map visualisations together.
-
-![Team project](https://img.shields.io/badge/TEAM_PROJECT-7C3AED?style=flat-square)  
-[My fork](https://github.com/Christting/Tree_Mapping_Data_System) · [Original project](https://github.com/jiahui-1101/Tree_Mapping_Data_System)
+| Project | What it is | Repository |
+|:--|:--|:--|
+| **LoadLight** | Student workload and wellbeing platform for tracking tasks, exploring commitments, and balancing schedules. | [Open repository](https://github.com/Christting/Loadlight) |
+| **EventOra** | Campus event platform for discovery, registration, digital tickets, QR check-in, and organiser tools. | [Open repository](https://github.com/Christting/EventOra) |
+| **Tree Mapping Data System** | Botanical-garden platform for tree records, visitor education, ranger workflows, and map visualisations. | [My fork](https://github.com/Christting/Tree_Mapping_Data_System) · [Original](https://github.com/jiahui-1101/Tree_Mapping_Data_System) |
 
 ## Individual & coursework projects
 
-| Project | Description | Technologies |
+| Project | What it is | Technologies |
 |:--|:--|:--|
-| [Employee Directory](https://github.com/Christting/Employee-Directory-with-Vue-3-Axios-Express-and-MySQL) | A full-stack employee directory with search and data management. | Vue 3 · Axios · Express · MySQL |
-| [Student Records App](https://github.com/Christting/crossplatform-Lab3-student-records-app-) | A cross-platform app for managing student records. | Flutter · Dart |
-| [PHP Slim REST API](https://github.com/Christting/Building-a-RESTful-API-with-PHP-Slim-4) | A RESTful API built with PHP and Slim 4. | PHP · Slim 4 |
-| [Spring Boot & Thymeleaf](https://github.com/Christting/SCSE3203-week02-demo) | A small web application built while learning Spring Boot and server-rendered views. | Java · Spring Boot · Thymeleaf |
+| [Employee Directory](https://github.com/Christting/Employee-Directory-with-Vue-3-Axios-Express-and-MySQL) | Full-stack employee directory with search and data management. | Vue 3 · Axios · Express · MySQL |
+| [Student Records App](https://github.com/Christting/crossplatform-Lab3-student-records-app-) | Cross-platform app for managing student records. | Flutter · Dart |
+| [PHP Slim REST API](https://github.com/Christting/Building-a-RESTful-API-with-PHP-Slim-4) | RESTful API built with PHP and Slim 4. | PHP · Slim 4 |
+| [Spring Boot & Thymeleaf](https://github.com/Christting/SCSE3203-week02-demo) | Web application built with Spring Boot and server-rendered views. | Java · Spring Boot · Thymeleaf |
 
 ## Education
 
