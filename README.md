@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Christ Ting — Software Engineering student at UTM" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Christ Ting — Software Engineering at Universiti Teknologi Malaysia" width="100%" />
 </div>
 
 <br />
@@ -14,35 +14,53 @@
 
 <br />
 
-## About
+> I enjoy the small moment when an idea becomes something useful.
 
-I’m a Software Engineering student at **Universiti Teknologi Malaysia** who enjoys building useful digital products. I’m especially interested in web and mobile development, AI, and IoT.
+I’m a Software Engineering student at **Universiti Teknologi Malaysia**. I like making thoughtful digital products and exploring how web, mobile, AI, and connected devices can solve everyday problems.
+
+---
 
 ## Selected work
 
-| Project | What it is | Recognition |
-|:--|:--|:--|
-| [**HolyShip**](https://github.com/Christting/HolyShip) | Evidence-based shipping document verification, combining automated checks with human review. | **Champion** · Averis × Monash Hackathon 2026 |
-| [**SeedDown**](https://github.com/jiahui-1101/SeedDown) | AI + IoT vertical farming with ESP32 sensors, growing guidance, and an interactive 3D farm dashboard. | **Netizen’s Choice Award** |
-| [**Portfolio**](https://christting-portfolio-2026.web.app) | A personal site for my background and selected projects. | — |
+### 01 · HolyShip
 
-## Areas I enjoy exploring
+An evidence-based workflow for checking shipping instructions against bills of lading, bringing automated verification and human review into one clear process.
 
-`Web & mobile products` &nbsp; `AI applications` &nbsp; `IoT systems` &nbsp; `Human-centered design`
+*Champion · Averis × Monash Hackathon 2026*  
+[Explore the project →](https://github.com/Christting/HolyShip)
 
-<details>
-  <summary><strong>Tools and technologies</strong></summary>
-  <br />
+### 02 · SeedDown
 
-  **Languages:** C++, Java, Python, JavaScript, TypeScript, PHP, R, SQL
+An AI and IoT vertical farming platform: ESP32 sensors, growing guidance, and an interactive 3D view of the farm, all in one connected experience.
 
-  **Frameworks & platforms:** React, Next.js, Vue, Flutter, Spring, Node.js, FastAPI, Firebase, ESP32
+*Netizen’s Choice Award*  
+[Explore the project →](https://github.com/jiahui-1101/SeedDown)
 
-  **Other tools:** Git, GitHub, MySQL, PostgreSQL, Three.js, Visual Studio Code
-</details>
+### 03 · Portfolio
+
+A small home on the web for my background, experiments, and selected work.
+
+[Visit the site →](https://christting-portfolio-2026.web.app)
+
+---
+
+## Things I like exploring
+
+Web and mobile experiences · AI that helps people make decisions · IoT and the physical world · Clear, considerate design
+
+## Tools in my notebook
+
+**Programming languages**  
+C++ · Java · Python · JavaScript · TypeScript · PHP · R · SQL
+
+**Frameworks and platforms**  
+React · Next.js · Vue · Flutter · Spring · Node.js · FastAPI · Firebase · ESP32
+
+**Other tools**  
+Git · GitHub · MySQL · PostgreSQL · Three.js · Visual Studio Code
 
 <br />
 
 <div align="center">
-  <sub>Always learning. Always building.</sub>
+  <sub>Still learning; always curious.</sub>
 </div>
