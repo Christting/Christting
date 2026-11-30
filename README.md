@@ -1,4 +1,5 @@
 <div align="center">
+  <h1>Hi, I am Christ Ting</h1>
   <img src="./assets/christ-cat-run.gif" alt="A little cat running across Christ's profile banner" width="100%" />
 </div>
 
@@ -52,40 +53,40 @@ I’m a Software Engineering student at **UTM** with experience building web, mo
 ## Tech stack
 
 **Programming languages**  
-![C++](https://img.shields.io/badge/C%2B%2B-697B68?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-697B68?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-697B68?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-697B68?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-697B68?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-697B68?style=flat-square&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/R-697B68?style=flat-square&logo=r&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-697B68?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-697B68?style=flat-square&logo=css3&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-59615D?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-59615D?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-59615D?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-59615D?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-59615D?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-59615D?style=flat-square&logo=php&logoColor=white)
+![R](https://img.shields.io/badge/R-59615D?style=flat-square&logo=r&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-59615D?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-59615D?style=flat-square&logo=css3&logoColor=white)
 
 **Frameworks & platforms**  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-A27C5A?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-A27C5A?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-A27C5A?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-A27C5A?style=flat-square&logo=vuedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-A27C5A?style=flat-square&logo=flutter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-A27C5A?style=flat-square&logo=fastapi&logoColor=white)
-![Slim](https://img.shields.io/badge/Slim-A27C5A?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-A27C5A?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-A27C5A?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-A27C5A?style=flat-square&logo=threedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-59615D?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-59615D?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-59615D?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-59615D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-59615D?style=flat-square&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-59615D?style=flat-square&logo=fastapi&logoColor=white)
+![Slim](https://img.shields.io/badge/Slim-59615D?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-59615D?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-59615D?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-59615D?style=flat-square&logo=threedotjs&logoColor=white)
 
 **Databases, tools & hardware**  
-![MySQL](https://img.shields.io/badge/MySQL-8A7480?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8A7480?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-8A7480?style=flat-square&logo=firebase&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-8A7480?style=flat-square&logo=espressif&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-8A7480?style=flat-square&logo=wireshark&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-8A7480?style=flat-square&logo=cisco&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-8A7480?style=flat-square&logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-8A7480?style=flat-square&logo=jira&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-8A7480?style=flat-square&logo=visualstudiocode&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-8A7480?style=flat-square&logo=autodesk&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-8A7480?style=flat-square&logo=visualstudio&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-59615D?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-59615D?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-59615D?style=flat-square&logo=firebase&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-59615D?style=flat-square&logo=espressif&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-59615D?style=flat-square&logo=wireshark&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-59615D?style=flat-square&logo=cisco&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-59615D?style=flat-square&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-59615D?style=flat-square&logo=jira&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-59615D?style=flat-square&logo=visualstudiocode&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-59615D?style=flat-square&logo=autodesk&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-59615D?style=flat-square&logo=visualstudio&logoColor=white)
 
 **Also used in projects:** Microsoft Graph API · localStorage
 
