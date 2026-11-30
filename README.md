@@ -10,16 +10,17 @@
 <br />
 
 <div align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-2563EB?style=for-the-badge" alt="About" /></a>
-  <a href="#achievements"><img src="https://img.shields.io/badge/ACHIEVEMENTS-DB2777?style=for-the-badge" alt="Achievements" /></a>
-  <a href="#competition-projects"><img src="https://img.shields.io/badge/COMPETITIONS-F97316?style=for-the-badge" alt="Competition projects" /></a>
-  <a href="#group-projects"><img src="https://img.shields.io/badge/GROUP_PROJECTS-7C3AED?style=for-the-badge" alt="Group projects" /></a>
-  <a href="#individual--coursework-projects"><img src="https://img.shields.io/badge/INDIVIDUAL_PROJECTS-0891B2?style=for-the-badge" alt="Individual projects" /></a>
-  <a href="#education"><img src="https://img.shields.io/badge/EDUCATION-059669?style=for-the-badge" alt="Education" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-4F46E5?style=for-the-badge" alt="Tech stack" /></a>
+  <a href="#about-me">About Me</a> &nbsp;·&nbsp;
+  <a href="#achievements">Achievements</a> &nbsp;·&nbsp;
+  <a href="#competition-projects">Competition Projects</a> &nbsp;·&nbsp;
+  <a href="#group-projects">Group Projects</a> &nbsp;·&nbsp;
+  <a href="#individual--coursework-projects">Individual & Coursework Projects</a> &nbsp;·&nbsp;
+  <a href="#education">Education</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#leadership--languages">Leadership & Languages</a>
 </div>
 
-## About me
+## About Me
 
 I’m a Software Engineering student at **UTM** with experience building web, mobile, AI, and IoT projects. I’m interested in user-centred product development, thoughtful UI/UX, and practical AI that helps solve everyday problems.
 
@@ -27,37 +28,37 @@ I’m a Software Engineering student at **UTM** with experience building web, mo
 
 | Result | Competition / project | Year |
 |:--|:--|:--:|
-| 🥇 **Champion** | Averis × Monash Hackathon · HolyShip | 2026 |
-| 🌟 **Netizen’s Choice Award** | UTM × Hackathon · SeedDown | 2026 |
-| 🚀 **Top 10 finalist** | UTMHackathon | 2026 |
-| 🌍 **Top 10 finalist** | 2nd Smart Earth Hackathon | 2026 |
+| **Champion** | Averis × Monash Hackathon · HolyShip | 2026 |
+| **Netizen’s Choice Award** | UTM × Hackathon · SeedDown | 2026 |
+| **Top 10 finalist** | UTMHackathon | 2026 |
+| **Top 10 finalist** | 2nd Smart Earth Hackathon | 2026 |
 
-## Competition projects
+## Competition Projects
 
-| Project | Event & recognition | What it is |
+| Project | Competition / recognition | What it is |
 |:--|:--|:--|
-| **HolyShip**<br />[My fork](https://github.com/Christting/HolyShip) · [Original](https://github.com/mavisbong41/HolyShip) | Averis × Monash Hackathon 2026<br />![Champion](https://img.shields.io/badge/CHAMPION-DB2777?style=flat-square) ![Team](https://img.shields.io/badge/TEAM-2563EB?style=flat-square) | Shipping-document verification that compares instructions with bills of lading, flags discrepancies, and routes uncertain cases for review. |
-| **SeedDown**<br />[My fork](https://github.com/Christting/SeedDown) · [Original](https://github.com/jiahui-1101/SeedDown) | UTM × Hackathon 2026<br />![Netizen's Choice](https://img.shields.io/badge/NETIZENS_CHOICE-7C3AED?style=flat-square) ![Team](https://img.shields.io/badge/TEAM-2563EB?style=flat-square) | AI + IoT vertical farming with ESP32 sensors, farm guidance, predictive alerts, and an interactive 3D dashboard. |
-| **Warung Wise** | KitaHack 2026<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Micro-hawker finance concept with receipt understanding, voice-based bookkeeping, profit insights, loan simulation, and reporting. |
-| **EcoRabbit**<br />[My fork](https://github.com/Christting/EcoRabbit) · [Original](https://github.com/jiahui-1101/SDG-XI-Hackathon) | SDG XI Hackathon 2025<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Sustainable-housing assistant centred on commute-aware recommendations and practical decision support. |
-| **PAYUNG**<br />[My fork](https://github.com/Christting/PAYUNG) · [Original](https://github.com/jiahui-1101/GodamLah2.0) | GodamLah 2.0 · 2025<br />![Competition](https://img.shields.io/badge/COMPETITION-F97316?style=flat-square) | Offline-first disaster-response concept connecting health profiles with clearer information and rescue workflows. |
+| [**HolyShip**](https://github.com/Christting/HolyShip) | Averis × Monash Hackathon 2026 · Champion · Team project | Shipping-document verification that compares instructions with bills of lading, flags discrepancies, and routes uncertain cases for review. |
+| [**SeedDown**](https://github.com/Christting/SeedDown) | UTM × Hackathon 2026 · Netizen’s Choice Award · Team project | AI + IoT vertical farming with ESP32 sensors, farm guidance, predictive alerts, and an interactive 3D dashboard. |
+| **Warung Wise** | KitaHack 2026 | Micro-hawker finance concept with receipt understanding, voice-based bookkeeping, profit insights, loan simulation, and reporting. |
+| [**EcoRabbit**](https://github.com/Christting/EcoRabbit) | SDG XI Hackathon 2025 | Sustainable-housing assistant centred on commute-aware recommendations and practical decision support. |
+| [**PAYUNG**](https://github.com/Christting/PAYUNG) | GodamLah 2.0 · 2025 | Offline-first disaster-response concept connecting health profiles with clearer information and rescue workflows. |
 
-## Group projects
+## Group Projects
 
-| Project | What it is | Repository |
-|:--|:--|:--|
-| **LoadLight** | Student workload and wellbeing platform for tracking tasks, exploring commitments, and balancing schedules. | [Open repository](https://github.com/Christting/Loadlight) |
-| **EventOra** | Campus event platform for discovery, registration, digital tickets, QR check-in, and organiser tools. | [Open repository](https://github.com/Christting/EventOra) |
-| **Tree Mapping Data System** | Botanical-garden platform for tree records, visitor education, ranger workflows, and map visualisations. | [My fork](https://github.com/Christting/Tree_Mapping_Data_System) · [Original](https://github.com/jiahui-1101/Tree_Mapping_Data_System) |
+| Project | What it is |
+|:--|:--|
+| [**LoadLight**](https://github.com/Christting/Loadlight) | Student workload and wellbeing platform for tracking tasks, exploring commitments, and balancing schedules. |
+| [**EventOra**](https://github.com/Christting/EventOra) | Campus event platform for discovery, registration, digital tickets, QR check-in, and organiser tools. |
+| [**Tree Mapping Data System**](https://github.com/Christting/Tree_Mapping_Data_System) | Botanical-garden platform for tree records, visitor education, ranger workflows, and map visualisations. |
 
-## Individual & coursework projects
+## Individual & Coursework Projects
 
 | Project | What it is | Technologies |
 |:--|:--|:--|
-| [Employee Directory](https://github.com/Christting/Employee-Directory-with-Vue-3-Axios-Express-and-MySQL) | Full-stack employee directory with search and data management. | Vue 3 · Axios · Express · MySQL |
-| [Student Records App](https://github.com/Christting/crossplatform-Lab3-student-records-app-) | Cross-platform app for managing student records. | Flutter · Dart |
-| [PHP Slim REST API](https://github.com/Christting/Building-a-RESTful-API-with-PHP-Slim-4) | RESTful API built with PHP and Slim 4. | PHP · Slim 4 |
-| [Spring Boot & Thymeleaf](https://github.com/Christting/SCSE3203-week02-demo) | Web application built with Spring Boot and server-rendered views. | Java · Spring Boot · Thymeleaf |
+| [**Employee Directory**](https://github.com/Christting/Employee-Directory-with-Vue-3-Axios-Express-and-MySQL) | Full-stack employee directory with search and data management. | Vue 3 · Axios · Express · MySQL |
+| [**Student Records App**](https://github.com/Christting/crossplatform-Lab3-student-records-app-) | Cross-platform app for managing student records. | Flutter · Dart |
+| [**PHP Slim REST API**](https://github.com/Christting/Building-a-RESTful-API-with-PHP-Slim-4) | RESTful API built with PHP and Slim 4. | PHP · Slim 4 |
+| [**Spring Boot & Thymeleaf**](https://github.com/Christting/SCSE3203-week02-demo) | Web application built with Spring Boot and server-rendered views. | Java · Spring Boot · Thymeleaf |
 
 ## Education
 
@@ -68,48 +69,16 @@ I’m a Software Engineering student at **UTM** with experience building web, mo
 
 **SPM · Science stream** · **10As**
 
-## Tech stack
+## Tech Stack
 
-**Programming languages**  
-![C++](https://img.shields.io/badge/C%2B%2B-2563EB?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-2563EB?style=flat-square&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/R-2563EB?style=flat-square&logo=r&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-2563EB?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-2563EB?style=flat-square&logo=css3&logoColor=white)
+**Programming languages:** C++, Java, Python, JavaScript, TypeScript, PHP, R  
+**Web:** HTML, CSS  
+**Frameworks & platforms:** Spring / Spring Boot, React, Next.js, Vue.js, Flutter, FastAPI, Slim, Node.js, Vite, Three.js  
+**Databases & cloud:** MySQL, PostgreSQL, Firebase / Firestore  
+**IoT & networking:** ESP32, Wireshark, Cisco Packet Tracer  
+**Development & design tools:** Visual Studio Code, Visual Studio, AutoCAD, GitHub, Jira, Microsoft Graph API
 
-**Frameworks & platforms**  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-7C3AED?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-7C3AED?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-7C3AED?style=flat-square&logo=vuedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-7C3AED?style=flat-square&logo=flutter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
-![Slim](https://img.shields.io/badge/Slim-7C3AED?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-7C3AED?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7C3AED?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-7C3AED?style=flat-square&logo=threedotjs&logoColor=white)
-
-**Databases, IoT & networking**  
-![MySQL](https://img.shields.io/badge/MySQL-0891B2?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0891B2?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-0891B2?style=flat-square&logo=firebase&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-0891B2?style=flat-square&logo=espressif&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-0891B2?style=flat-square&logo=wireshark&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-0891B2?style=flat-square&logo=cisco&logoColor=white)
-
-**Development & design tools**  
-![GitHub](https://img.shields.io/badge/GitHub-DB2777?style=flat-square&logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-DB2777?style=flat-square&logo=jira&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-DB2777?style=flat-square&logo=visualstudiocode&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-DB2777?style=flat-square&logo=autodesk&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-DB2777?style=flat-square&logo=visualstudio&logoColor=white)
-![Microsoft Graph API](https://img.shields.io/badge/Microsoft_Graph_API-DB2777?style=flat-square&logo=microsoft&logoColor=white)
-
-## Leadership & languages
+## Leadership & Languages
 
 **Head of Multimedia · FDC · 2026–2027**  
 Creating visual content and multimedia coverage for dance events and communications.
