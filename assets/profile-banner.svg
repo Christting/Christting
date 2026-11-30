@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090B0F"/>
+      <stop offset=".58" stop-color="#111821"/>
+      <stop offset="1" stop-color="#10131B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#79E6D2"/>
+      <stop offset="1" stop-color="#88A9FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(185 165 -210 235 1022 34)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#304A66" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#111821" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow)"/>
+  <path d="M1 220.5H1199" stroke="#25303D"/>
+  <path d="M72 220.5H235" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="1018" cy="129" r="72" stroke="#9AAEC8" stroke-opacity=".18"/>
+  <circle cx="1018" cy="129" r="48" stroke="#9AAEC8" stroke-opacity=".28"/>
+  <circle cx="1018" cy="129" r="24" stroke="url(#accent)" stroke-opacity=".9"/>
+  <circle cx="1018" cy="129" r="4" fill="#8FE5D5"/>
+  <path d="M1018 34V57M1018 201V224M923 129H946M1090 129H1113" stroke="#9AAEC8" stroke-opacity=".34"/>
+  <circle cx="1112" cy="72" r="3" fill="#88A9FF"/>
+  <circle cx="925" cy="185" r="3" fill="#79E6D2"/>
+  <text x="72" y="82" fill="#8FA0B5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">SOFTWARE ENGINEERING · UTM</text>
+  <text x="68" y="151" fill="#F3F6FA" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Christ Ting</text>
+  <text x="72" y="187" fill="#B7C2D0" font-family="Arial, Helvetica, sans-serif" font-size="18">Building useful things with software.</text>
+</svg>
